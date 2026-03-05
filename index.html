@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div id="main">
+        <header>
+            <h1>Práctica HTML y CSS</h1>
+            <p class="subtitulo">Práctica de maquetación con HTML y CSS</p>
+        </header>
+
+        <nav>
+            <ul>
+                <li>Noticias</li>
+                <li>Deportes</li>
+                <li>Música</li>
+                <li>Cotilleo</li>
+            </ul>
+        </nav>
+        <div id="principal">
+           <main>
+            <section>Noticias Nacionales
+                <article>
+                    <header><h3>Noticia 1</h3></header>
+                    <div class="contenido_articulo">
+                        <img src="descarga.jpg" alt="Imagen noticia">
+                        <p>Este es el texto de la noticia 4 que habla de un suceso pcurrido este fin de semana</p>
+                    </div>
+                </article>
+
+                <article>
+                    <header><h3>Noticia 2</h3></header>
+                    <div class="contenido_articulo">
+                        <img src="imagen2.jpg" alt="Imagen noticia">
+                        <p>Este es el texto de la noticia 4 que habla de un suceso pcurrido este fin de semana</p>
+                    </div>
+                </article>
+
+            </section>
+            <section>Noticias Locales
+                <article>
+                    <header><h3>Noticia 3</h3></header>
+                    <div class="contenido_articulo">
+                        <img src="imagen3.jpg" alt="Imagen noticia">
+                        <p>Este es el texto de la noticia 3</p>
+                    </div>
+                </article>
+
+                <article>
+                    <header><h3>Noticia 4</h3></header>
+                    <div class="contenido_articulo">
+                        <img src="imagen4.jpg" alt="Imagen noticia">
+                        <p>Este es el texto de la noticia 4 que habla de un suceso pcurrido este fin de semana</p>
+                    </div>
+                </article>
+            </section>
+           </main> 
+
+           <aside>
+            <section>
+                <h3>Redes sociales</h3>
+                 <img src="descarga.jpg" alt="Imagen redes sociales">
+            </section>
+            <section>
+                <h3>Sección contacto</h3>
+                 <img src="descarga.jpg" alt="Imagen contacto">
+            </section>
+           </aside>
+        </div>
+        <footer>Ejercicio 1º DAM - Lenguaje de Marcas</footer>
+    </div>
+    
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+<?php
+$nombre = "";
+
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+    $nombre = $_POST["nombre"] ?? "";
+}
+?>
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario PHP sencillo</title>
+
+    <!-- CSS separado -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<div class="contenedor">
+    <h2>Formulario sencillo</h2>
+
+    <form method="POST">
+        <input type="text" name="nombre" placeholder="Tu nombre">
+        <button type="submit">Enviar</button>
+    </form>
+
+    <?php if ($nombre) echo "<p>Hola $nombre</p>"; ?>
+</div>
+</body>
+</html>
